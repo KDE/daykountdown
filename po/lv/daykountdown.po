@@ -1,0 +1,282 @@
+# Latvian translation for daykountdown.
+# This file is distributed under the same license as the daykountdown package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: daykountdown\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-02 03:22+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#. i18nc is useful for adding context for translators
+#: src/contents/ui/AddEditSheet.qml:43
+#, kde-format
+msgctxt "@title:window"
+msgid "Add kountdown"
+msgstr "Pievienot atpakaļskaitīšanu"
+
+#: src/contents/ui/AddEditSheet.qml:44
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit kountdown"
+msgstr "Rediģēt atpakaļskaitīšanu"
+
+#: src/contents/ui/AddEditSheet.qml:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: src/contents/ui/AddEditSheet.qml:55
+#, kde-format
+msgid "Event name (required)"
+msgstr "Notikuma nosaukums (obligāts)"
+
+#: src/contents/ui/AddEditSheet.qml:62
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: src/contents/ui/AddEditSheet.qml:63
+#, kde-format
+msgid "Optional"
+msgstr "Neobligāts"
+
+#: src/contents/ui/AddEditSheet.qml:80
+#, kde-format
+msgid "Kountdown Colour"
+msgstr "Atpakaļskaitīšanas krāsa"
+
+#: src/contents/ui/AddEditSheet.qml:94
+#, kde-format
+msgid "Colour:"
+msgstr "Krāsa:"
+
+#: src/contents/ui/AddEditSheet.qml:166
+#, kde-format
+msgid "Date"
+msgstr "Datums"
+
+#: src/contents/ui/AddEditSheet.qml:174
+#, kde-format
+msgctxt "@action:button"
+msgid "Change"
+msgstr "Mainīt"
+
+#: src/contents/ui/AddEditSheet.qml:187
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: src/contents/ui/AddEditSheet.qml:197
+#, kde-format
+msgctxt "@action:button"
+msgid "Done"
+msgstr "Gatavs"
+
+#: src/contents/ui/EventsCalendarPage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Events"
+msgstr "Notikumi"
+
+#: src/contents/ui/EventsCalendarPage.qml:151
+#, kde-format
+msgid "No events on this day"
+msgstr "Šajā dienā nav notikumu"
+
+#: src/contents/ui/KountdownCard.qml:38
+#, kde-format
+msgid "%1 "
+msgstr "%1 "
+
+#: src/contents/ui/KountdownsPage.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Kountdowns"
+msgstr "Atpakaļskaitīšanas"
+
+#. i18n function returns translated string
+#: src/contents/ui/KountdownsPage.qml:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Add kountdown"
+msgstr "Pievienot atpakaļskaitīšanu"
+
+#: src/contents/ui/KountdownsPage.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Sort by"
+msgstr "Kārtot pēc"
+
+#: src/contents/ui/KountdownsPage.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Creation (ascending)"
+msgstr "Izveides (augošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:43
+#, kde-format
+msgctxt "@action:button"
+msgid "Creation (descending)"
+msgstr "Izveides (dilstošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:47
+#, kde-format
+msgctxt "@action:button"
+msgid "Date (ascending)"
+msgstr "Datuma (augošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:51
+#, kde-format
+msgctxt "@action:button"
+msgid "Date (descending)"
+msgstr "Datuma (dilstošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Alphabetical (ascending)"
+msgstr "Alfabēta (augošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:59
+#, kde-format
+msgctxt "@action:button"
+msgid "Alphabetical (descending)"
+msgstr "Alfabēta (dilstošā secībā)"
+
+#: src/contents/ui/KountdownsPage.qml:92
+#, kde-format
+msgid "Today is %1"
+msgstr "Šodien ir %1"
+
+#: src/contents/ui/KountdownsPage.qml:105
+#, kde-format
+msgid "Add some kountdowns!"
+msgstr "Pievienojiet kādu atpakaļskaitīšanu!"
+
+#: src/contents/ui/main.qml:24
+#, kde-format
+msgctxt "@title:window"
+msgid "Day Kountdown"
+msgstr "Day Kountdown"
+
+#: src/contents/ui/main.qml:42
+#, kde-format
+msgid "Import"
+msgstr "Importēt"
+
+#: src/contents/ui/main.qml:58
+#, kde-format
+msgid "Export"
+msgstr "Eksportēt"
+
+#: src/contents/ui/main.qml:64
+#, kde-format
+msgid "Clear all kountdowns"
+msgstr "Notīrīt visas atpakaļskaitīšanas"
+
+#: src/contents/ui/main.qml:77
+#, kde-format
+msgid "About DayKountdown"
+msgstr "Par DayKountdown"
+
+#: src/contents/ui/main.qml:80
+#, kde-format
+msgid "About"
+msgstr "Par"
+
+#: src/contents/ui/main.qml:83
+#, kde-format
+msgid "Quit"
+msgstr "Iziet"
+
+#: src/contents/ui/main.qml:100
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove all kountdowns"
+msgstr "Izņemt visas atpakaļskaitīšanas"
+
+#: src/contents/ui/main.qml:103
+#, kde-format
+msgid "Are you sure you want to delete all your kountdowns?"
+msgstr "Vai tiešām vēlaties dzēst visas atpakaļskaitīšanas?"
+
+#: src/contents/ui/SettingsPage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: src/contents/ui/SettingsPage.qml:30
+#, kde-format
+msgid "Calendar settings"
+msgstr "Kalendāra iestatījumi"
+
+#: src/importexport.cpp:43
+#, kde-format
+msgid "Save File As"
+msgstr "Saglabāt datni kā"
+
+#: src/importexport.cpp:60
+#, kde-format
+msgid "Import file"
+msgstr "Importēt datni"
+
+#: src/main.cpp:61
+#, kde-format
+msgctxt "@title"
+msgid "DayKountdown"
+msgstr "DayKountdown"
+
+#: src/main.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "A day countdown application"
+msgstr "Lietotne atpakaļskaitīšanai līdz dienai"
+
+#: src/main.cpp:65
+#, kde-format
+msgctxt "@info:credit"
+msgid "Claudio Cambra"
+msgstr "Claudio Cambra"
+
+#: src/main.cpp:65
+#, kde-format
+msgctxt "@info:credit"
+msgid "Creator"
+msgstr "Radītājs"
+
+#: src/main.cpp:67
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: src/main.cpp:67
+#, kde-format
+msgctxt "@info:credit"
+msgid "SQLite pro and code review"
+msgstr "SQLite profesionālis un koda pārskatīšana"
